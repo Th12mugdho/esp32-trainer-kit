@@ -71,16 +71,3 @@ The remote broadcasts to every kit in range. To control just one, enter the MAC 
 1. Write it as a function in a new `.cpp` file in `firmware/trainer_kit`, and return when `waitOrBack()` is true.
 2. Declare the function in `features.h`.
 3. Add it to the `FEATURES` list in `trainer_kit.ino`.
-
-## Team
-
-Built by Group 1 for EEE383 at BRAC University, Fall 2025.
-
-| Area | Members |
-|---|---|
-| Project manager | Mehzabin Mahmud |
-| UI/UX | Farhat Imtiaz Bhuiyan, Fahad Bin Hossain |
-| Power | Rupkotha Tasnim Prioty, Noushin Anjum Nishi |
-| Controller | Shadid Al Akib, Rajia Sultana Sujan |
-| Communication | Shadid Al Akib, Rohon Saha, Md. Tasneemul Hassan |
-| Structure and integration | Shadid Al Akib, Rafiul Islam Riad |
