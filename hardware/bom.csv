@@ -1,0 +1,30 @@
+Subsystem,Component,Quantity,Unit price (BDT),Total (BDT),Supplier
+UI/UX,0.96 inch OLED display,1,395,395,https://store.roboticsbd.com/arduino-shield/1328-096-inch-i2c-oled-display-white-robotics-bangladesh.html
+UI/UX,16x2 LCD display,1,240,240,
+Power,LM buck converter,2,120,240,https://store.roboticsbd.com/power-module-adapter/1953-12V-24V-to-5v-3a-super-mini-super-size-dc-step-down-buck-converter-module-robotics-bangladesh.html
+Power,18650 Li-ion battery,3,170,510,https://store.roboticsbd.com/battery/1776-37v-18650-sanford-rechargeable-battery-robotics-bangladesh.html
+Power,18650 holder (3 cells),1,75,75,https://store.roboticsbd.com/power-module-adapter/988-18650-battery-holder-3s-with-wire-robotics-bangladesh.html
+Power,USB-C charger,1,77,77,https://www.dunia.com.bd/product/type-c-bms-2s-3s-4s-1a-2a-4a-18650-lithium-battery-charger-board-step-up-boost-module-for-li-po-polymer-power-bank/
+Power,USB-C cable,1,175,175,https://www.startech.com.bd/yison-celebrat-cb-33-a-c-type-c-cable
+Power,220 ohm resistor,12,2,24,https://robodocbd.com/product/220-ohm-1-4w-resistor
+Power,1k ohm resistor,10,1.5,15,https://store.roboticsbd.com/resistor/242-1k-ohm-14w-carbon-film-resistor-pack-of-10-robotics-bangladesh.html
+Power,10k ohm resistor,10,1.5,15,https://store.roboticsbd.com/resistor/243-10k-ohm-14w-carbon-film-resistor-pack-of-10-robotics-bangladesh.html
+Controller,ESP32 development board,3,450,1350,https://store.roboticsbd.com/development-boards/948-esp32-esp-32s-30p-nodemcu-development-board-wireless-wifi-robotics-bangladesh.html
+Controller,L298N motor driver,1,180,180,https://store.roboticsbd.com/motor-driver/376-l298n-h-bridge-dual-motor-driver-stepper-motor-driver-robotics-bangladesh.html
+Controller,DHT11 sensor,1,120,120,https://store.roboticsbd.com/sensors/667-dht11-temperature-and-relative-humidity-sensor-module-for-arduino-robotics-bangladesh.html
+Controller,HC-SRF05 ultrasonic sensor,1,500,500,
+Controller,12 V DC motor,1,630,630,https://store.roboticsbd.com/gear-motor-bangladesh/2521-16ga-050-12v-dc-gear-motor-60rpm-robotics-bangladesh.html
+Integration,Push button,12,5,60,https://store.roboticsbd.com/electronic-switches/1415-push-button-4-pin-robotics-bangladesh.html
+Integration,4x4 keypad,1,200,200,https://store.roboticsbd.com/keypad-touch-human-interface/3264-4x4-micro-switch-matrix-keypad.html
+Integration,10k ohm potentiometer,3,24,72,https://store.roboticsbd.com/components/996-10k-ohm-potentiometer-robotics-bangladesh.html
+Integration,Speaker,1,45,45,https://store.roboticsbd.com/audio-voice-speech-module/2694-4cm-thin-speaker-8-ohm-025w-robotics-bangladesh.html
+Integration,5 mm LED,20,5,100,https://store.roboticsbd.com/components/768-5-mm-red-led-robotics-bangladesh.html
+Integration,Male-to-male jumper wires (set),1,160,160,https://store.roboticsbd.com/connector/2105-male-to-male-jumper-wires-40-pin-30cm-robotics-bangladesh.html
+Integration,Female-to-female jumper wires (set),1,140,140,https://store.roboticsbd.com/connector/2106-female-to-female-jumper-wires-40-pin-30cm-robotics-bangladesh.html
+Integration,Male-to-female jumper wires (set),1,100,100,https://store.roboticsbd.com/robotics-parts/31-1-jumper-wire-40-pcs-set-20cm-robotics-bangladesh.html
+Integration,Veroboard (40 cm),6,35,210,https://store.roboticsbd.com/robotics-parts/1363-veroboard-line-type-robotics-bangladesh.html
+Integration,PCF8574 I/O expansion module,1,160,160,https://store.roboticsbd.com/electronics-module/2727-pcf8574-i2c-io-expansion-module-robotics-bangladesh.html
+Integration,Slide switch,12,10,120,https://store.roboticsbd.com/electronic-switches/146-spdt-slide-switch-2mm-spacing-robotics-bangladesh.html
+Integration,74HC595 shift register,1,110,110,https://allmartbd.com/product/sn74hc595d-serial-to-parallel-shift-register-ic/
+Integration,Male header pins,100,,180,https://store.roboticsbd.com/connector/653-male-pin-header-single-row-l-shaped-robotics-bangladesh.html
+Integration,Female header pins,100,,420,https://store.roboticsbd.com/connector/2401-127mm-140-pin-female-single-row-pin-header-strip-robotics-bangladesh.html

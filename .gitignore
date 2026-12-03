@@ -1,0 +1,17 @@
+# Wi-Fi credentials
+secrets.h
+
+# Original report and assignment files, not part of the repository
+_source_documents/
+
+# Build output and logs
+build/
+*.log
+readings.csv
+__pycache__/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
