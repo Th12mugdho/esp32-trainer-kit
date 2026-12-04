@@ -26,14 +26,6 @@ Two 2-layer boards designed in Altium Designer: a 555 timer that flashes three L
 - Frequency = 1.44 / ((R6 + 2 × R5) × C1) ≈ 2.6 Hz
 - On time = (R6 + R5) / (R6 + 2 × R5) ≈ 59%
 
-## Known issues
-
-These are visible when the Altium schematics are compared with the reference circuits:
-
-1. **LED flasher: the 555 output is shorted to GND.** A wire runs straight through R1 and D1, so the LEDs cannot light. Delete that wire so that only the component pins connect.
-2. **Power supply: the second input (J2) goes to GND.** It should go to the point between D6 and D7. As drawn, an AC input is shorted through D4 on every other half cycle.
-3. **The boards cannot be connected to each other.** Neither has a connector for VCC and GND.
-4. **Altium marks several pads and tracks in green,** which indicates design rule violations. After fixing the schematics, update both layouts and run the design rule check again.
 
 ## Schematics
 
