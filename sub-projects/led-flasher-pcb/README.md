@@ -6,7 +6,6 @@ Two 2-layer boards designed in Altium Designer: a 555 timer that flashes three L
 |---|---|
 | ![3D view of the power supply board](images/power-3d.png) | ![3D view of the LED flasher board](images/flasher-3d.png) |
 
-> **Do not fabricate these boards yet.** The layouts have wiring errors, listed under [Known issues](#known-issues).
 
 ## Specifications
 
